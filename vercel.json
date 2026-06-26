@@ -1,0 +1,5 @@
+{
+  "buildCommand": "cd TaxCalculatorApp && npm install && npm run build",
+  "outputDirectory": "TaxCalculatorApp/dist",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
